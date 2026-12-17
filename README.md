@@ -64,14 +64,11 @@ I'm a Full-Stack Developer passionate about combining web development with Artif
 
 ---
 
+<div align="center">
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fathimathulraifa-np)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white)](https://raifa-portfolio.vercel.app)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Raifa509)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fathimathulraifa-np) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white)](https://raifa-portfolio.vercel.app) [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Raifa509)
 
 📧 **Email:** fathimathulraifanp@gmail.com
 
@@ -81,3 +78,4 @@ I'm a Full-Stack Developer passionate about combining web development with Artif
 
 ⭐ Thanks for visiting my profile!
 
+</div>
