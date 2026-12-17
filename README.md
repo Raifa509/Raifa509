@@ -1,111 +1,83 @@
+
+<div align="center">
+
 # 👋 Hi, I'm Fathimathul Raifa NP
+### Full-Stack Developer | AI & ML Enthusiast
+![Profile Visitors](https://komarev.com/ghpvc/?username=Raifa509&label=PROFILE+VISITORS&color=blueviolet&style=for-the-badge)
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=AI%2FML+Developer;Generative+AI+%7C+RAG+%7C+LLMs;Python+%7C+Machine+Learning;Full-Stack+Developer](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=AI%2FML+Developer;Generative+AI+%7C+RAG+%7C+LLMs;Python+%7C+Machine+Learning;Full-Stack+Developer)" alt="Typing SVG" />
-\</p>
+</div>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Raifa509&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=Raifa509\&label=PROFILE+VIEWS\&color=blueviolet\&style=for-the-badge)" alt="Profile Views" />
-&#x20; \<img src="[https://img.shields.io/github/followers/Raifa509?style=for-the-badge&label=Followers&color=blue](https://img.shields.io/github/followers/Raifa509?style=for-the-badge\&label=Followers\&color=blue)" alt="Followers" />
-\</p>
+## 💜 About Me
 
----
+I'm a Full-Stack Developer passionate about combining web development with Artificial Intelligence to build meaningful digital experiences.
 
-## 💫 About Me
+💻 Building scalable applications using Next.js, React and Node.js.
 
-- 🤖 AI/ML Developer passionate about building intelligent applications.
-- 🧠 Interested in Generative AI, RAG, LLMs, and Machine Learning.
-- 💻 Experienced in building full-stack web applications.
-- 🐍 Working with Python and AI-powered solutions.
-- 📍 Based in Dubai, UAE.
-- 🌐 Portfolio: [Visit My Portfolio](https://raifa-portfolio.vercel.app/)
+🤖 Developing AI-powered applications using RAG and LLMs.
+
+🧠 Exploring Machine Learning, Semantic Search and Generative AI.
+
+🚀 Experienced in multi-vendor e-commerce application development.
+
+🌍 Based in Sharjah, UAE | Open to Opportunities.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 🤖 AI & Machine Learning
+### 💻 Languages
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,tensorflow](https://skillicons.dev/icons?i=python,tensorflow)" alt="Python and TensorFlow" />
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/ChromaDB-5B4BDB?style=for-the-badge](https://img.shields.io/badge/ChromaDB-5B4BDB?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Groq-000000?style=for-the-badge](https://img.shields.io/badge/Groq-000000?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)" />
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-### 💻 Frontend Development
+### 🎨 Frontend
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nextjs,react,angular,js,ts,html,css,tailwind](https://skillicons.dev/icons?i=nextjs,react,angular,js,ts,html,css,tailwind)" alt="Frontend Technologies" />
-\</p>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 ### ⚙️ Backend & Databases
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,mysql](https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,mysql)" alt="Backend and Databases" />
-\</p>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### 🔧 Tools & Platforms
+### 🤖 AI & Machine Learning
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,postman,vercel,figma](https://skillicons.dev/icons?i=git,github,docker,postman,vercel,figma)" alt="Development Tools" />
-\</p>
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
----
+### 🔧 Tools
 
-## 🚀 Featured Projects
-
-### 🤖 Raivox – AI Portfolio Chatbot
-
-An AI-powered chatbot that helps visitors explore my skills, projects, and experience through natural conversations.
-
-### 📄 AskPDF – AI PDF Assistant
-
-A RAG-based assistant that answers questions from uploaded PDF documents and provides relevant sources.
-
-### 🏥 PCOS Detection
-
-A machine learning project for classifying ultrasound images using deep learning and traditional ML algorithms.
-
-### 🧠 Parkinson's Disease Detection
-
-A machine learning model that detects Parkinson's disease using biomedical voice measurements.
-
-### 🏠 HomeServe – Home Services Platform
-
-A full-stack platform for browsing home services and scheduling regular or emergency bookings.
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 ---
 
-## 📊 GitHub Statistics
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Raifa509&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Raifa509\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Raifa509&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Raifa509\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+## 🤝 Connect With Me
 
-\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=Raifa509&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Raifa509\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fathimathulraifa-np)
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white)](https://raifa-portfolio.vercel.app)
 
-## 🌐 Let's Connect
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Raifa509)
 
-\<p align="center">
-&#x20; \<a href="[https://raifa-portfolio.vercel.app/](https://raifa-portfolio.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/fathimathulraifa-np](https://www.linkedin.com/in/fathimathulraifa-np)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:fathimathulraifanp\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
-&#x20; \</a>
-\</p>
+📧 **Email:** fathimathulraifanp@gmail.com
 
 ---
 
-\<p align="center">
-&#x20; 💙 Thanks for visiting my profile!
-&#x20; \<br />
-&#x20; \<i>Building, learning, and exploring the world of AI, one project at a time.\</i>
-\</p>
+### ✨ "Turning ideas into meaningful digital experiences."
+
+⭐ Thanks for visiting my profile!
+
